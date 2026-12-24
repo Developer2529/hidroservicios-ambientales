@@ -1,1 +1,128 @@
 @import 'tailwindcss';
+
+@theme {
+  /* === MARCA: TURQUESA (Base cliente: #12A99D) === */
+  --color-brand-50: #eaf6f5;
+  --color-brand-100: #d4f1ee;
+  --color-brand-200: #a9e1dc;
+  --color-brand-500: #12a99d;
+  --color-brand-700: #0d8279;
+  --color-brand-800: #0b6e66;
+  --color-brand-900: #08544e;
+
+  /* === ACENTO: NARANJA (Base cliente: #FF8C1B) === */
+  --color-accent-50: #fff1e0;
+  --color-accent-500: #ff8c1b;
+  --color-accent-600: #e67600;
+
+  /* === SUPERFICIES Y BORDES === */
+  --color-surface-base: #ffffff;
+  --color-surface-muted: #f4f7f7;
+  --color-line-subtle: #dfe8e8;
+
+  /* === TEXTOS (INK) === */
+  --color-ink-500: #737373;
+  --color-ink-600: #525252;
+  --color-ink-800: #1e293b;
+  --color-ink-900: #111827;
+
+  /* === ALIAS SEMÁNTICOS === */
+  --color-cta: var(--color-accent-500);
+  --color-cta-hover: var(--color-accent-600);
+
+  /* === TIPOGRAFÍA (npm i @fontsource-variable/plus-jakarta-sans) === */
+  --font-sans: 'Plus Jakarta Sans Variable', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    @apply bg-surface-base font-sans text-ink-800 antialiased;
+  }
+}
+
+@layer components {
+  /* Contenedor y ritmo vertical comunes a todas las secciones */
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .section-y {
+    @apply py-16 lg:py-24;
+  }
+
+  /* Botones */
+  .btn-cta {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg
+           bg-cta px-6 py-3 font-semibold text-ink-900
+           transition-colors duration-200 hover:bg-cta-hover
+           focus-visible:outline-2 focus-visible:outline-offset-2
+           focus-visible:outline-brand-800;
+  }
+  .btn-secondary {
+    @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg
+           border border-brand-700 bg-transparent px-6 py-3 font-semibold
+           text-brand-800 transition-colors duration-200
+           hover:bg-brand-50
+           focus-visible:outline-2 focus-visible:outline-offset-2
+           focus-visible:outline-brand-800;
+  }
+
+  /* Enlaces del navbar: subrayado naranja en el activo */
+  .nav-link {
+    @apply relative px-1 py-2 text-sm font-medium text-ink-600 transition-colors
+           hover:text-brand-800
+           after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5
+           after:origin-left after:scale-x-0 after:bg-accent-500
+           after:transition-transform hover:after:scale-x-100
+           focus-visible:outline-2 focus-visible:outline-offset-4
+           focus-visible:outline-brand-800;
+  }
+  .nav-link.is-active {
+    @apply text-brand-800 after:scale-x-100;
+  }
+
+  /* Icono en caja turquesa (tarjetas de servicio) */
+  .icon-box {
+    @apply inline-flex size-14 items-center justify-center rounded-xl
+           bg-brand-100 text-brand-700;
+  }
+
+  /* Campos de formulario */
+  .field {
+    @apply w-full rounded-lg border border-line-subtle bg-surface-base px-4 py-3
+           text-ink-900 placeholder:text-ink-500
+           focus-visible:border-brand-700 focus-visible:outline-2
+           focus-visible:outline-offset-0 focus-visible:outline-brand-200;
+  }
+}
+
+
+@layer components {
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 0.55s ease-out,
+      transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
