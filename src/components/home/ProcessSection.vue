@@ -1,4 +1,4 @@
-<script setup lang="ts">
+<!-- <script setup lang="ts">
 import { processSteps } from '@/data/process'
 import SectionHeading from '@/components/ui/SectionHeading.vue'
 </script>
@@ -8,7 +8,7 @@ import SectionHeading from '@/components/ui/SectionHeading.vue'
         <div class="container-page">
             <SectionHeading title="Cómo trabajamos"
                 description="Un proceso claro, de la primera visita a la operación diaria." />
-            <!-- Aquí sí es una secuencia real, por eso se numera -->
+       
             <ol class="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
                 <li v-for="(step, i) in processSteps" :key="step.title" class="border-t-4 border-brand-700 pt-6">
                     <div class="flex items-center justify-between">
@@ -21,4 +21,12 @@ import SectionHeading from '@/components/ui/SectionHeading.vue'
             </ol>
         </div>
     </section>
+</template> -->
+
+<script setup lang="ts">
+// Desactivado: ya no se utiliza @/data/process
+</script>
+
+<template>
+  <div v-if="false" />
 </template>
