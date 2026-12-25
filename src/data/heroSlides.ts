@@ -28,6 +28,12 @@ export const heroSlides: HeroSlide[] = [
 ];
 
 import type { Project, ProjectCategory } from '@/types'
+import trampaGrasaPozo from '@/assets/img/projects/trampa-grasa-pozo.jpg.jpeg'
+import registroInspeccion from '@/assets/img/projects/registro-inspeccion.jpg.jpeg'
+import mantenimientoPlanta from '@/assets/img/projects/mantenimiento-planta.jpg.jpeg'
+import mantenimientoLaguna from '@/assets/img/projects/mantenimiento-laguna.jpg.jpeg'
+import saneamientoPozo from '@/assets/img/projects/saneamiento-pozo.jpg.jpeg'
+import inspeccionSistemas from '@/assets/img/projects/inspeccion-sistemas.jpeg'
 
 export const projectFilters: { value: ProjectCategory | 'todo'; label: string }[] = [
   { value: 'todo', label: 'Todo' },
@@ -38,42 +44,41 @@ export const projectFilters: { value: ProjectCategory | 'todo'; label: string }[
   { value: 'saneamiento', label: 'Saneamiento ambiental' },
 ]
 
-// Guarda las fotos en public/img/projects/ y verifica que nombre y extensión coincidan.
 export const projects: Project[] = [
   {
     id: 'planta-grasa',
     title: 'Limpieza de trampa de grasa y pozo séptico',
     category: 'pozos',
-    image: '/img/projects/trampa-grasa-pozo.jpg.jpeg',
+    image: trampaGrasaPozo,
   },
   {
     id: 'registro',
     title: 'Limpieza de registro y cámara de inspección',
     category: 'registros',
-    image: '/img/projects/registro-inspeccion.jpg.jpeg',
+    image: registroInspeccion,
   },
   {
     id: 'mant-planta',
     title: 'Mantenimiento a planta',
     category: 'plantas',
-    image: '/img/projects/mantenimiento-planta.jpg.jpeg',
+    image: mantenimientoPlanta,
   },
   {
     id: 'mant-laguna',
     title: 'Mantenimiento de laguna',
     category: 'lagunas',
-    image: '/img/projects/mantenimiento-laguna.jpg.jpeg',
+    image: mantenimientoLaguna,
   },
   {
     id: 'san-pozo',
     title: 'Saneamiento ambiental de pozo séptico',
     category: 'saneamiento',
-    image: '/img/projects/saneamiento-pozo.jpg.jpeg',
+    image: saneamientoPozo,
   },
   {
     id: 'inspeccion-integral',
     title: 'Evaluación integral y control de sistemas de tratamiento',
     category: 'plantas',
-    image: '/img/projects/inspeccion-sistemas.jpeg',
+    image: inspeccionSistemas,
   },
 ]
