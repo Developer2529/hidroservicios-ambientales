@@ -28,12 +28,6 @@ export const heroSlides: HeroSlide[] = [
 ];
 
 import type { Project, ProjectCategory } from '@/types'
-import trampaGrasaPozo from '../../public/img/projects/trampa-grasa-pozo.jpg.jpeg'
-import registroInspeccion from '../../public/img/projects/registro-inspeccion.jpg.jpeg'
-import mantenimientoPlanta from '../../public/img/projects/mantenimiento-planta.jpg.jpeg'
-import mantenimientoLaguna from '../../public/img/projects/mantenimiento-laguna.jpg.jpeg'
-import saneamientoPozo from '../../public/img/projects/saneamiento-pozo.jpg.jpeg'
-import inspeccionSistemas from '../../public/img/projects/inspeccion-sistemas.jpeg'
 
 export const projectFilters: { value: ProjectCategory | 'todo'; label: string }[] = [
   { value: 'todo', label: 'Todo' },
@@ -49,36 +43,36 @@ export const projects: Project[] = [
     id: 'planta-grasa',
     title: 'Limpieza de trampa de grasa y pozo séptico',
     category: 'pozos',
-    image: trampaGrasaPozo,
+    image: '/img/projects/trampa-grasa-pozo.jpg.jpeg',
   },
   {
     id: 'registro',
     title: 'Limpieza de registro y cámara de inspección',
     category: 'registros',
-    image: registroInspeccion,
+    image: '/img/projects/registro-inspeccion.jpg.jpeg',
   },
   {
     id: 'mant-planta',
     title: 'Mantenimiento a planta',
     category: 'plantas',
-    image: mantenimientoPlanta,
+    image: '/img/projects/mantenimiento-planta.jpg.jpeg',
   },
   {
     id: 'mant-laguna',
     title: 'Mantenimiento de laguna',
     category: 'lagunas',
-    image: mantenimientoLaguna,
+    image: '/img/projects/mantenimiento-laguna.jpg.jpeg',
   },
   {
     id: 'san-pozo',
     title: 'Saneamiento ambiental de pozo séptico',
     category: 'saneamiento',
-    image: saneamientoPozo,
+    image: '/img/projects/saneamiento-pozo.jpg.jpeg',
   },
   {
     id: 'inspeccion-integral',
     title: 'Evaluación integral y control de sistemas de tratamiento',
     category: 'plantas',
-    image: inspeccionSistemas,
+    image: '/img/projects/inspeccion-sistemas.jpeg',
   },
 ]
