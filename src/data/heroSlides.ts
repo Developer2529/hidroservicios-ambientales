@@ -28,12 +28,12 @@ export const heroSlides: HeroSlide[] = [
 ];
 
 import type { Project, ProjectCategory } from '@/types'
-import trampaGrasaPozo from '@/assets/img/projects/trampa-grasa-pozo.jpg.jpeg'
-import registroInspeccion from '@/assets/img/projects/registro-inspeccion.jpg.jpeg'
-import mantenimientoPlanta from '@/assets/img/projects/mantenimiento-planta.jpg.jpeg'
-import mantenimientoLaguna from '@/assets/img/projects/mantenimiento-laguna.jpg.jpeg'
-import saneamientoPozo from '@/assets/img/projects/saneamiento-pozo.jpg.jpeg'
-import inspeccionSistemas from '@/assets/img/projects/inspeccion-sistemas.jpeg'
+import trampaGrasaPozo from '../../public/img/projects/trampa-grasa-pozo.jpg.jpeg'
+import registroInspeccion from '../../public/img/projects/registro-inspeccion.jpg.jpeg'
+import mantenimientoPlanta from '../../public/img/projects/mantenimiento-planta.jpg.jpeg'
+import mantenimientoLaguna from '../../public/img/projects/mantenimiento-laguna.jpg.jpeg'
+import saneamientoPozo from '../../public/img/projects/saneamiento-pozo.jpg.jpeg'
+import inspeccionSistemas from '../../public/img/projects/inspeccion-sistemas.jpeg'
 
 export const projectFilters: { value: ProjectCategory | 'todo'; label: string }[] = [
   { value: 'todo', label: 'Todo' },
