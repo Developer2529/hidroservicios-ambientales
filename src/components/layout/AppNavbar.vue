@@ -37,9 +37,9 @@ watch(() => route.fullPath, () => (isOpen.value = false))
                         <img width="60" height="60" src="../../assets/img/favicon.ico.png" alt="">
                     </span>
                     <span class="leading-tight">
-                        <span class="block text-base font-bold text-brand-800">Hidroservicios</span>
+                        <span class="block text-2xl font-bold text-brand-800">Hidroservicios</span>
                         <!-- <span class="block text-base font-bold text-brand-800">Ambientales</span> -->
-                        <span class="block text-xs font-medium text-ink-600">Ambientales</span>
+                        <span class="block text-[1rem] font-medium text-ink-600">Ambientales</span>
                     </span>
                 </RouterLink>
 
