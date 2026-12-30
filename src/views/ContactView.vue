@@ -82,10 +82,10 @@ const primaryWhatsappUrl = computed(() =>
             </a>
           </div>
 
-          <p class="mt-5 text-sm text-brand-100/90">
+          <!-- <p class="mt-5 text-sm text-brand-100/90">
             Tip: para cotizar más rápido, indica el tipo de inmueble, sector o ciudad y cualquier
             detalle útil (puedes enviar fotos directo en el chat).
-          </p>
+          </p> -->
         </div>
 
         <!-- Accesos rápidos por servicio -->
