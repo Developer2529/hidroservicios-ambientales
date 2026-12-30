@@ -4,8 +4,8 @@ export const projectFilters: { value: ProjectCategory | 'todo'; label: string }[
   { value: 'todo', label: 'Todo' },
   { value: 'pozos', label: 'Limpieza de pozos' },
   { value: 'registros', label: 'Limpieza de registros' },
-  { value: 'lagunas', label: 'Mantenimiento de lagunas' },
-  { value: 'plantas', label: 'Mantenimiento de plantas' },
+  { value: 'lagunas', label: 'Mantenimiento de lagunas artificiales' },
+  { value: 'plantas', label: 'Mantenimiento a planta de tratamiento' },
   { value: 'saneamiento', label: 'Saneamiento ambiental' },
 ]
 
@@ -24,13 +24,13 @@ export const projects: Project[] = [
   },
   {
     id: 'mant-planta',
-    title: 'Mantenimiento a planta',
+    title: 'Mantenimiento a planta de tratamiento',
     category: 'plantas',
     image: '/img/projects/mantenimiento-planta.jpeg',
   },
   {
     id: 'mant-laguna',
-    title: 'Mantenimiento de laguna',
+    title: 'Mantenimiento de lagunas artificiales',
     category: 'lagunas',
     image: '/img/projects/mantenimiento-laguna.jpeg',
   },

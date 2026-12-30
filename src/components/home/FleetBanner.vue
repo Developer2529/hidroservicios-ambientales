@@ -29,7 +29,7 @@ import { toTel } from '@/utils/format'
           {{ company.truckCapacityLiters }}
         </p>
         <p class="mt-1 text-base text-brand-100 sm:text-lg">
-          litros de capacidad de succión por camión
+          galones de capacidad de succión por camión
         </p>
         <a :href="toTel(company.phones[0])" class="btn-cta mt-6 w-full sm:w-auto">
           <Phone :size="18" aria-hidden="true" />

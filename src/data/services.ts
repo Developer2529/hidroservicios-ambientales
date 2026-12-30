@@ -11,7 +11,7 @@ export const services: Service[] = [
   },
   {
     id: 'lagunas',
-    title: 'Mantenimiento de lagunas y estanques',
+    title: 'Mantenimiento de lagunas artificiales y estanques',
     summary: 'Limpieza y retiro de lodos en lagunas y estanques.',
     icon: Waves,
   },

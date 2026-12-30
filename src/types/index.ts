@@ -19,7 +19,6 @@ export interface Sector {
 
 export interface PricingPlan {
   id: string
-  title: string
   items: string[]
 }
 

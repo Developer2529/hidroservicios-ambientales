@@ -1,6 +1,8 @@
 <script setup lang="ts">
-import { RouterLink } from 'vue-router'
+import { MessageCircle } from '@lucide/vue'
 import { services } from '@/data/services'
+import { company } from '@/data/company'
+import { toWhatsApp } from '@/utils/format'
 import PageHeader from '@/components/ui/PageHeader.vue'
 import SectorsSection from '@/components/home/SectorsSection.vue'
 import FleetBanner from '@/components/home/FleetBanner.vue'
@@ -30,12 +32,20 @@ import PricingSection from '@/components/home/PricingSection.vue'
           <p class="mt-1 text-ink-600">{{ s.summary }}</p>
         </div>
 
-        <RouterLink
-          :to="{ path: '/contacto', query: { servicio: s.id } }"
+        <a
+          :href="
+            toWhatsApp(
+              company.whatsapp,
+              `Hola, me interesa solicitar información y cotización sobre: ${s.title}.`,
+            )
+          "
+          target="_blank"
+          rel="noopener noreferrer"
           class="btn-secondary shrink-0"
         >
+          <MessageCircle :size="18" aria-hidden="true" />
           Solicita el servicio
-        </RouterLink>
+        </a>
       </li>
     </ul>
   </section>

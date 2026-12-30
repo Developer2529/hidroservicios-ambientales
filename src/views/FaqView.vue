@@ -1,12 +1,11 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { RouterLink } from 'vue-router'
-import { ArrowRight, Phone } from '@lucide/vue'
+import { MessageCircle, Phone } from '@lucide/vue'
 import PageHeader from '@/components/ui/PageHeader.vue'
 import FaqAccordion from '@/components/faq/FaqAccordion.vue'
 import { faqCategoryLabels, faqs } from '@/data/faq'
 import { company } from '@/data/company'
-import { toTel } from '@/utils/format'
+import { toTel, toWhatsApp } from '@/utils/format'
 import type { FaqCategory } from '@/types'
 
 type FilterKey = FaqCategory | 'todas'
@@ -18,6 +17,11 @@ const filteredFaqs = computed(() =>
   activeCategory.value === 'todas'
     ? faqs
     : faqs.filter((item) => item.category === activeCategory.value),
+)
+
+const faqWhatsappUrl = toWhatsApp(
+  company.whatsapp,
+  'Hola, tengo una duda sobre sus servicios y me gustaría recibir asesoría.',
 )
 </script>
 
@@ -66,10 +70,15 @@ const filteredFaqs = computed(() =>
           </p>
 
           <div class="mt-5 flex flex-col gap-3 sm:flex-row lg:flex-col">
-            <RouterLink to="/contacto" class="btn-cta w-full sm:w-auto lg:w-full">
+            <a
+              :href="faqWhatsappUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-cta w-full sm:w-auto lg:w-full"
+            >
+              <MessageCircle :size="18" aria-hidden="true" />
               Solicitar asesoría
-              <ArrowRight :size="18" aria-hidden="true" />
-            </RouterLink>
+            </a>
             <a :href="toTel(company.phones[0])" class="btn-secondary w-full sm:w-auto lg:w-full">
               <Phone :size="18" aria-hidden="true" />
               Llamar

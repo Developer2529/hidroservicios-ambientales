@@ -1,8 +1,12 @@
 <script setup lang="ts">
-import { RouterLink } from 'vue-router'
-import { ArrowRight, Phone } from '@lucide/vue'
+import { MessageCircle, Phone } from '@lucide/vue'
 import { company } from '@/data/company'
-import { toTel } from '@/utils/format'
+import { toTel, toWhatsApp } from '@/utils/format'
+
+const ctaWhatsappUrl = toWhatsApp(
+  company.whatsapp,
+  'Hola, necesito una cotización o asesoría para mi empresa o inmueble.',
+)
 </script>
 
 <template>
@@ -11,7 +15,7 @@ import { toTel } from '@/utils/format'
       <div
         class="rounded-2xl bg-brand-800 bg-[radial-gradient(rgba(255,255,255,0.08)_1px,transparent_1px)] bg-size-[20px_20px] px-6 py-10 sm:px-10 sm:py-12 lg:flex lg:items-center lg:justify-between lg:gap-10 lg:px-12"
       >
-        <div class="max-w-xl ">
+        <div class="max-w-xl">
           <h2 class="text-2xl font-bold tracking-tight text-white text-pretty sm:text-3xl">
             ¿Necesitas una solución para tu empresa o inmueble?
           </h2>
@@ -21,10 +25,15 @@ import { toTel } from '@/utils/format'
         </div>
 
         <div class="mt-6 flex flex-col gap-3 sm:flex-row lg:mt-0 lg:shrink-0">
-          <RouterLink to="/contacto" class="btn-cta w-full sm:w-auto">
+          <a
+            :href="ctaWhatsappUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-cta w-full sm:w-auto"
+          >
+            <MessageCircle :size="18" aria-hidden="true" />
             Contáctanos
-            <ArrowRight :size="18" aria-hidden="true" />
-          </RouterLink>
+          </a>
           <a
             :href="toTel(company.phones[0])"
             class="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-white/25 bg-white/10 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:w-auto"
