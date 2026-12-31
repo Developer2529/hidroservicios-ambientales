@@ -1,4 +1,15 @@
-import { CircleDot, Droplets, Factory, Filter, Gauge, Trash2, Truck, Waves } from '@lucide/vue'
+import {
+  CircleDot,
+  Droplets,
+  Factory,
+  Filter,
+  Gauge,
+  Trash2,
+  Truck,
+  Waves,
+  ArrowDownToLine,
+  Construction,
+} from '@lucide/vue'
 import type { Service } from '@/types'
 
 // Los títulos son los del sitio anterior. Los resúmenes son propuestos: validar con el cliente.
@@ -50,5 +61,26 @@ export const services: Service[] = [
     title: 'Extracción de pozo lodosal',
     summary: 'Extracción de lodos con camiones de succión.',
     icon: Truck,
+  },
+  {
+    id: 'camion-grua-plataforma-bivial',
+    title: 'Camión grúa, plataforma y bivial',
+    summary:
+      'Servicio y soporte con camión grúa, plataforma y equipo bivial para maniobras, traslado y trabajos operativos en campo.',
+    icon: Construction,
+  },
+  {
+    id: 'hidrolavado-alta-presion',
+    title: 'Máquinas de altísima presión',
+    summary:
+      'Bombas de agua de altísima presión para la limpieza profunda de grandes superficies verticales y horizontales.',
+    icon: Gauge,
+  },
+  {
+    id: 'perforacion-pozos',
+    title: 'Perforación de pozos para agua y filtrantes',
+    summary:
+      'Perforación de pozos para abastecimiento de agua y pozos filtrantes para el drenaje y disposición adecuada de aguas residuales y pluviales.',
+    icon: ArrowDownToLine,
   },
 ]

@@ -56,7 +56,7 @@ onUnmounted(() => stopAutoplay());
 
 <template>
   <div
-    class="group relative aspect-4/3 w-full overflow-hidden rounded-2xl border border-line-subtle bg-brand-900 shadow-lg"
+    class="group relative aspect-video w-full overflow-hidden rounded-2xl border border-line-subtle bg-brand-900 shadow-lg"
     role="region"
     aria-roledescription="carrusel"
     aria-label="Servicios y operaciones de Hidroservicios Ambientales"
@@ -78,18 +78,21 @@ onUnmounted(() => stopAutoplay());
         :alt="slide.alt"
         :loading="index === 0 ? 'eager' : 'lazy'"
         class="h-full w-full object-cover"
+        :style="{ objectPosition: slide.objectPosition ?? 'center' }"
       />
 
-      <!-- Gradiente oscuro para legibilidad del pie de foto -->
+      <!-- Gradiente oscuro más compacto para no tapar las llantas ni la rotulación -->
       <div
-        class="absolute inset-x-0 bottom-0 bg-linear-to-t from-brand-900/90 via-brand-900/45 to-transparent p-5 pt-16 sm:p-6"
+        class="absolute inset-x-0 bottom-0 bg-linear-to-t from-brand-900/85 via-brand-900/35 to-transparent pb-3 pl-3.5 pr-16 pt-8 sm:pb-5 sm:pl-5 sm:pr-24 sm:pt-14"
       >
         <span
           class="inline-block rounded-full bg-accent-500 px-2.5 py-0.5 text-xs font-semibold text-ink-900"
         >
           {{ slide.tag }}
         </span>
-        <p class="mt-2 max-w-md text-sm font-medium text-surface-base sm:text-base">
+        <p
+          class="mt-1.5 max-w-md text-xs font-medium leading-snug text-surface-base sm:mt-2 sm:text-sm md:text-base"
+        >
           {{ slide.caption }}
         </p>
       </div>
@@ -116,7 +119,7 @@ onUnmounted(() => stopAutoplay());
       </button>
 
       <!-- Indicadores (dots) -->
-      <div class="absolute right-5 bottom-5 z-20 flex items-center gap-2">
+      <div class="absolute bottom-3.5 right-3.5 z-20 flex items-center gap-2 sm:bottom-5 sm:right-5">
         <button
           v-for="(slide, index) in slides"
           :key="slide.id"

@@ -1,12 +1,12 @@
 import type { HeroSlide } from '@/types/hero'
 
 export const heroSlides: HeroSlide[] = [
-  {
+{
     id: 1,
-    image: '/img/hero/foto_3.jpeg',
-    alt: 'Operación y monitoreo de planta de tratamiento de aguas residuales',
-    tag: 'Plantas de tratamiento',
-    caption: 'Operación y mantenimiento preventivo bajo estándares de calidad.',
+    image: '/img/hero/foto_3.jpg',
+    alt: 'Tanquero de Hidroservicios Ambientales operando en una calle inundada junto a un elevado',
+    tag: 'Emergencias 24/7',
+    caption: 'Respuesta ante inundaciones y extracción de agua acumulada en vía pública.',
   },
   {
     id: 2,
@@ -17,7 +17,7 @@ export const heroSlides: HeroSlide[] = [
   },
   {
     id: 3,
-    image: '/img/hero/foto_1.jpeg',
+    image: '/img/hero/foto_2-old.jpeg',
     alt: 'Técnicos evaluando parámetros de agua tratada en instalaciones',
     tag: 'Asesoría ambiental',
     caption: 'Más de 34 años acompañando empresas en República Dominicana.',

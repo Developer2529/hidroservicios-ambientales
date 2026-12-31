@@ -28,8 +28,10 @@ export interface Project {
   id: string
   title: string
   category: ProjectCategory
-  /** URL de la foto (opcional). Sin foto se muestra un bloque con ícono. */
-  image?: string
+  image: string
+  objectPosition?: string
+  fit?: 'cover' | 'contain'
+  cropBorder?: boolean // útil solo si dejas los bordes blancos de foto_5 sin recortar
 }
 
 export type FaqCategory = 'servicios' | 'mantenimiento' | 'cotizacion' | 'cobertura'

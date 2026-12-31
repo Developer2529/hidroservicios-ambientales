@@ -4,4 +4,5 @@ export interface HeroSlide {
   alt: string;
   tag: string;
   caption: string;
+  objectPosition?: string;
 }

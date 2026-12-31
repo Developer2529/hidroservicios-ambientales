@@ -12,6 +12,7 @@ import {
 import type { Sector } from '@/types'
 
 export const sectors: Sector[] = [
+  { title: 'Puertos', icon: Anchor },
   { title: 'Planteles escolares', icon: GraduationCap },
   { title: 'Comunidades rurales', icon: TreePine },
   { title: 'Industrias y zonas francas', icon: Factory },
@@ -20,5 +21,5 @@ export const sectors: Sector[] = [
   { title: 'Ayuntamientos municipales', icon: Landmark },
   { title: 'Torres residenciales', icon: Building2 },
   { title: 'Plazas comerciales', icon: Store },
-  { title: 'Puertos', icon: Anchor },
+
 ]
